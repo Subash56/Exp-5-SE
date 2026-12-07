@@ -1,10 +1,29 @@
 # Exp - 5 STUDENT ENROLLMENT SYSTEM
 
+
 # AIM:
+To develop a project Student Registration System using Rational Rose Software and to implement the software in Java
 
 # SRS (Procedure):
+1. Use case Diagram
+2. Activity Diagram
+3. Class Diagram
+4. Sequence Diagram
+5. Communication Diagram
+6. Package Diagram
 
 # DIAGRAMS:
-(upload all 6 diagrams)
+## 1. Use case Diagram
 
-# RESULT:
+<img width="1182" height="1061" alt="image" src="https://github.com/user-attachments/assets/39adba7e-135d-40af-aae1-fa15c1d00ef4" />
+
+
+
+## 2. Activity Diagram
+<img width="520" height="1293" alt="image" src="https://github.com/user-attachments/assets/e046cba0-c64e-4d34-80ac-cdd5b9d75049" />
+
+
+
+
+## 3. Class Diagram
+<img width="1111" height="663" alt="image" src="https://github.com/user-attachments/assets/cbe59bc3-4a79-4250-90a7-31bf993efea7" />
